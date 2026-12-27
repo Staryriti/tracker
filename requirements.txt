@@ -1,0 +1,7 @@
+requests
+numpy
+folium
+streamlit
+streamlit-folium
+skyfield
+sgp4
